@@ -1,5 +1,7 @@
 # Disproof of Lyapin's Notebook Problems 3.2 and 3.3 (S. Kublanovsky)
 
+[![unsolved-science PR #4911](https://img.shields.io/badge/unsolved--science-PR%20%234911-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4911)
+
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the complete negative resolution of **Problems 3.2 and 3.3** (posed by **S. Kublanovsky**) from *The Lyapin's Notebook: a collection of unsolved problems in Semigroup Theory* (`arXiv:2604.04763`, April 2026, Section 3 *Endomorphisms*; continuation of *The Sverdlovsk Notebook*, `MATH-10008`).
 
 ## Problem Statements (Verbatim, Section 3)
