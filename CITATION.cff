@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/lyapin-problems-3-2-3-3-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25264859"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25264859"
+    description: "Zenodo archived release"
 date-released: "2026-12-16"
