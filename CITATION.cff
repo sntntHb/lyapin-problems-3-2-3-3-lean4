@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Lyapin's Notebook Problems 3.2 and 3.3 (S. Kublanovsky)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/lyapin-problems-3-2-3-3-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
